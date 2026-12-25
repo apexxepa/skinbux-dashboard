@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{s as e}from"./BLmMSRMO.js";import{Hn as t,Mn as n,Xt as r,hn as i,nn as a}from"#entry";import{t as o}from"./DIAoEmmV.js";var s=Object.assign(a({__name:`SetFilter`,setup(a){let{filter:s,filterItems:c}=e();return(e,a)=>(i(),r(o,{modelValue:t(s),"onUpdate:modelValue":a[0]||=e=>n(s)?s.value=e:null,items:t(c),size:`sm`,class:`w-40`,"aria-label":`Set`},null,8,[`modelValue`,`items`]))}}),{__name:`SetFilter`});export{s as t};

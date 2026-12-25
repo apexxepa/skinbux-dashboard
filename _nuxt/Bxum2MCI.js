@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{Fn as e,Jt as t,Q as n,Sn as r,Vn as i,nt as a}from"#entry";function o(r){let i=n({dir:e(`ltr`)});return t(()=>r?.value||i.dir?.value||`ltr`)}function s(e){return t(()=>!i(e)||!!a(e)?.closest(`form`))}function c(e,t=`reka`){if(e)return e;let i,a=n({useId:void 0});return i=a.useId?a.useId():r?.(),t?`${t}-${i}`:i}export{s as n,o as r,c as t};

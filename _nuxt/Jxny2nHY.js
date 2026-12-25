@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{Qt as e,hn as t,t as n,yn as r}from"#entry";var i={},a={class:`min-h-dvh grid place-items-center px-4 bg-zinc-950 text-white`};function o(n,i){return t(),e(`main`,a,[r(n.$slots,`default`)])}var s=n(i,[[`render`,o]]);export{s as default};

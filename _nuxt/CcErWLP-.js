@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{$t as e,Kn as t,Qt as n,Yt as r,Zt as i,hn as a,nn as o,yn as s}from"#entry";var c={class:`mb-6`},l={class:`text-2xl font-bold text-white`},u={key:0,class:`text-zinc-400 text-sm mt-1`},d=Object.assign(o({__name:`PageHeader`,props:{title:{},subtitle:{}},setup(o){return(d,f)=>(a(),n(`div`,c,[r(`h1`,l,t(o.title),1),o.subtitle||d.$slots.default?(a(),n(`p`,u,[s(d.$slots,`default`,{},()=>[e(t(o.subtitle),1)])])):i(``,!0)]))}}),{__name:`PageHeader`});export{d as t};
